@@ -19,7 +19,7 @@ An intelligent, deterministic AI agent built with **LangGraph** and **Hybrid RAG
 
 ## 📂 Repository Structure
 
-- `Financial_Document_Agent _s21516.ipynb` — Main Jupyter Notebook containing the complete pipeline: PDF ingestion, vector indexing, LangGraph state machine, financial validation logic, and visualization outputs.
+- `Financial_Document_Agent.ipynb` — Main Jupyter Notebook containing the complete pipeline: PDF ingestion, vector indexing, LangGraph state machine, financial validation logic, and visualization outputs.
 
 ## ▶️ How to Run
 
